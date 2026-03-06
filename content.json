@@ -1,0 +1,39 @@
+{
+  "business_name": "The Pool Works OC",
+  "phone": "(714) 624-8820",
+  "email": "Bob@thepoolworksoc.com",
+  "address": "Buena Park, CA (Orange County)",
+  "hours": null,
+  "services": [
+    "Pool Cleaning — skim pool surface, vacuum pool bottom, brush pool walls and tile",
+    "Pool Maintenance — inspect all pool systems and components to ensure proper operation",
+    "Water Chemistry — water chemistry certified, proper chemistry prevents damaged plaster and equipment",
+    "Pool Repair — repair all different equipment for swimming pools and spas",
+    "Commercial Pool Service — residential and commercial properties",
+    "Algae, Stain & Scale Prevention — bio-friendly solutions for algae, stain and scale prevention"
+  ],
+  "about_text": "Thank you for visiting The Pool Works. We are a family owned business that provides quality service, competitive rates and a professional manner that promotes trust and loyalty. You will have more time for the important things in life, like family, friends, hobbies or entertaining around your pool maintained by The Pool Works. Using only the finest premium pool friendly chemicals and materials, our pool service maintains your water clarity and sanitation while providing complete cleaning service for your pool. We skim pool surface, vacuum pool bottom, brush pool walls and tile when necessary and maintain your filtration system. We inspect all pool systems and components to ensure proper operation. The Pool Works has been in business since 1989.",
+  "certifications": [
+    "CA Contractor's #646699 Specialty #C61D35",
+    "Bonded & Insured",
+    "NSPF Former Member, Member # 92-319629",
+    "IPSSA Association President 2011/2012",
+    "Water Chemistry Certified"
+  ],
+  "service_areas": ["Anaheim", "Buena Park", "Costa Mesa", "Cypress", "Fountain Valley", "Garden Grove", "Huntington Beach", "Newport Beach", "Newport Coast", "Orange", "Stanton", "Westminster"],
+  "years_in_business": "since 1989",
+  "testimonials": [],
+  "team_members": [],
+  "social_links": {},
+  "brand_colors": {
+    "primary": "#0369a1",
+    "secondary": "#0ea5e9"
+  },
+  "images_downloaded": [
+    "assets/images/nspf-badge.png",
+    "assets/images/ipssa-badge.gif",
+    "assets/images/pool-photo.jpg",
+    "assets/images/pool-photo.webp"
+  ],
+  "scraping_notes": "Site has expired SSL certificate — scraped with -k flag. Pool photo is 160x160px (low resolution from original site). No street address listed on site. No testimonials. No hours listed."
+}

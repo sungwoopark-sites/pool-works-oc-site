@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pool Works OC | Pool Cleaning & Service Orange County CA</title>
+  <meta name="description" content="The Pool Works OC — family-owned pool cleaning, maintenance, and repair serving Orange County since 1989. Licensed, bonded & insured. Call (714) 624-8820.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Pool Works OC | Pool Cleaning & Service Orange County">
+  <meta property="og:description" content="Family-owned pool service since 1989. Licensed CA Contractor #646699. Serving Buena Park, Cypress, Fountain Valley, Garden Grove & more. (714) 624-8820.">
+  <meta property="og:url" content="https://pool-works-oc-site.vercel.app">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://pool-works-oc-site.vercel.app/assets/images/pool-photo.webp">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <!-- Preload hero image -->
+  <link rel="preload" as="image" href="/assets/images/pool-photo.webp">
+
+  <!-- Google Fonts — non-render-blocking -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap&font-display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap"></noscript>
+
+  <!-- Critical CSS -->
+  <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/style.css"></noscript>
+
+  <!-- Non-critical animations -->
+  <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/animations.css"></noscript>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "The Pool Works OC",
+    "description": "Family-owned pool cleaning, maintenance, and repair service in Orange County, CA since 1989.",
+    "url": "https://pool-works-oc-site.vercel.app",
+    "telephone": "(714) 624-8820",
+    "email": "Bob@thepoolworksoc.com",
+    "image": "https://pool-works-oc-site.vercel.app/assets/images/pool-photo.webp",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Buena Park",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Anaheim", "Buena Park", "Costa Mesa", "Cypress", "Fountain Valley", "Garden Grove", "Huntington Beach", "Newport Beach", "Newport Coast", "Orange", "Stanton", "Westminster"],
+    "foundingDate": "1989"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="header-inner">
+        <a href="/" class="logo" aria-label="The Pool Works OC - Home">
+          <span class="logo-icon">🌊</span>
+          <span class="logo-text">The Pool Works <span class="logo-oc">OC</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#service-areas">Service Areas</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a href="tel:7146248820" class="btn btn-primary header-cta">Call (714) 624-8820</a>
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile nav -->
+    <nav class="mobile-nav" id="mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+      <a href="#services" tabindex="-1">Services</a>
+      <a href="#about" tabindex="-1">About</a>
+      <a href="#service-areas" tabindex="-1">Service Areas</a>
+      <a href="#contact" tabindex="-1">Contact</a>
+      <a href="tel:7146248820" class="btn btn-primary mobile-cta" tabindex="-1">Call (714) 624-8820</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-bg">
+        <img
+          src="/assets/images/pool-photo.webp"
+          alt="Clean swimming pool maintained by The Pool Works OC"
+          width="160"
+          height="160"
+          fetchpriority="high"
+          class="hero-pool-img"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Family-Owned Since 1989</p>
+          <h1>Orange County's Trusted Pool Service Professionals</h1>
+          <p class="hero-desc">Quality pool cleaning, maintenance, and repair — serving Buena Park, Cypress, Fountain Valley, Garden Grove, Huntington Beach and surrounding communities.</p>
+          <div class="hero-actions">
+            <a href="tel:7146248820" class="btn btn-primary">Call (714) 624-8820</a>
+            <a href="#contact" class="btn btn-outline">Get a Free Quote</a>
+          </div>
+          <div class="hero-badges">
+            <span class="badge">✓ Licensed CA #646699</span>
+            <span class="badge">✓ Bonded &amp; Insured</span>
+            <span class="badge">✓ Water Chemistry Certified</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar" aria-label="Trust indicators">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">🏆</span>
+            <div>
+              <strong>35+ Years</strong>
+              <p>In business since 1989</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">📋</span>
+            <div>
+              <strong>Licensed &amp; Insured</strong>
+              <p>CA Contractor #646699</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">🧪</span>
+            <div>
+              <strong>Chemistry Certified</strong>
+              <p>Proper water balance guaranteed</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">🏠</span>
+            <div>
+              <strong>Residential &amp; Commercial</strong>
+              <p>All pool types serviced</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="services-heading">Our Pool Services</h2>
+          <p>Complete pool care from weekly maintenance to full equipment repair</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">🌊</div>
+            <h3>Pool Cleaning</h3>
+            <p>We skim pool surface, vacuum pool bottom, and brush pool walls and tile — leaving your pool sparkling clean every visit.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">⚙️</div>
+            <h3>Pool Maintenance</h3>
+            <p>We inspect all pool systems and components to ensure proper operation of your filtration system and equipment.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">🧪</div>
+            <h3>Water Chemistry</h3>
+            <p>Water chemistry certified — proper chemistry prevents damaged plaster and equipment. We care for what you can't see.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">🔧</div>
+            <h3>Pool &amp; Spa Repair</h3>
+            <p>We repair all types of swimming pool and spa equipment. Residential and commercial properties welcome.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">🌿</div>
+            <h3>Algae &amp; Scale Prevention</h3>
+            <p>Bio-friendly solutions for the prevention of algae, stain, and scale in swimming pools — improving water quality through knowledge and science.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">🏢</div>
+            <h3>Commercial Pool Service</h3>
+            <p>Specializing in pool service for both residential and commercial properties with competitive rates and professional service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h2 id="about-heading">A Family Business Built on Trust</h2>
+            <p>Thank you for visiting The Pool Works. We are a family owned business that provides quality service, competitive rates, and a professional manner that promotes trust and loyalty.</p>
+            <p>You will have more time for the important things in life — like family, friends, hobbies, or entertaining around your pool — maintained by The Pool Works.</p>
+            <p>Using only the finest premium pool friendly chemicals and materials, our pool service maintains your water clarity and sanitation while providing complete cleaning service. <strong>The Pool Works has been in business since 1989.</strong></p>
+            <div class="about-credentials">
+              <div class="credential">
+                <img src="/assets/images/nspf-badge.png" alt="NSPF Former Member badge" width="116" height="100" loading="lazy">
+                <span>NSPF Former Member<br>Member #92-319629</span>
+              </div>
+              <div class="credential">
+                <img src="/assets/images/ipssa-badge.gif" alt="IPSSA Association President 2011/2012 badge" width="103" height="94" loading="lazy">
+                <span>IPSSA Association<br>President 2011/2012</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-highlights reveal">
+            <div class="highlight-card">
+              <span class="highlight-num">1989</span>
+              <span class="highlight-label">Year Founded</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-num">35+</span>
+              <span class="highlight-label">Years of Experience</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-num">#646699</span>
+              <span class="highlight-label">CA Contractor License</span>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-num">12</span>
+              <span class="highlight-label">Cities Served</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Areas -->
+    <section class="service-areas" id="service-areas" aria-labelledby="areas-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="areas-heading">Service Areas</h2>
+          <p>Proudly serving Orange County communities</p>
+        </div>
+        <ul class="areas-list" aria-label="Cities we serve">
+          <li>Anaheim</li>
+          <li>Buena Park</li>
+          <li>Costa Mesa</li>
+          <li>Cypress</li>
+          <li>Fountain Valley</li>
+          <li>Garden Grove</li>
+          <li>Huntington Beach</li>
+          <li>Newport Beach</li>
+          <li>Newport Coast</li>
+          <li>Orange</li>
+          <li>Stanton</li>
+          <li>Westminster</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h2 id="contact-heading">Get in Touch</h2>
+            <p>Ready to get your pool sparkling? Give us a call or send us a message — we'd love to earn your business.</p>
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:7146248820">(714) 624-8820</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:Bob@thepoolworksoc.com">Bob@thepoolworksoc.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Service Area</strong>
+                  <span>Orange County, CA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" action="https://formspree.io/f/xyzformspree" method="POST" aria-label="Contact form">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required placeholder="John Smith" autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(714) 555-0100" autocomplete="tel">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="john@example.com" autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="service">Service Needed</label>
+                <select id="service" name="service">
+                  <option value="">Select a service...</option>
+                  <option value="pool-cleaning">Pool Cleaning</option>
+                  <option value="pool-maintenance">Pool Maintenance</option>
+                  <option value="water-chemistry">Water Chemistry</option>
+                  <option value="pool-repair">Pool &amp; Spa Repair</option>
+                  <option value="algae-prevention">Algae &amp; Scale Prevention</option>
+                  <option value="commercial">Commercial Service</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about your pool..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">The Pool Works <span class="logo-oc">OC</span></span>
+          <p>Family-owned pool cleaning, maintenance, and repair serving Orange County since 1989.</p>
+          <p><strong>License:</strong> CA Contractor #646699 | Bonded &amp; Insured</p>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p><a href="tel:7146248820">(714) 624-8820</a></p>
+          <p><a href="mailto:Bob@thepoolworksoc.com">Bob@thepoolworksoc.com</a></p>
+          <p>Orange County, CA</p>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li>Pool Cleaning</li>
+            <li>Pool Maintenance</li>
+            <li>Water Chemistry</li>
+            <li>Pool &amp; Spa Repair</li>
+            <li>Commercial Service</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 The Pool Works OC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
