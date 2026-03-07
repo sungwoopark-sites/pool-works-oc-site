@@ -25,9 +25,8 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap&font-display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap"></noscript>
 
-  <!-- Critical CSS -->
-  <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="css/style.css"></noscript>
+  <!-- Critical CSS — synchronous to prevent CLS -->
+  <link rel="stylesheet" href="css/style.css">
 
   <!-- Non-critical animations -->
   <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'">
